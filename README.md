@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0066-plus-one) |
 | [3870-count-commas-in-range](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/3875-construct-uniform-parity-array-i) |
 ## Recursion
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0051-n-queens) |
+| [0066-plus-one](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0120-triangle) |
