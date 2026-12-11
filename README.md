@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0120-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0128-longest-consecutive-sequence) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0120-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
 | ------- |
