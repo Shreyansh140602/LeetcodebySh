@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0217-contains-duplicate) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0088-merge-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0020-valid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
