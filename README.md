@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0283-move-zeroes) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
 |  |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0268-missing-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
