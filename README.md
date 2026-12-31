@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0228-summary-ranges](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0349-intersection-of-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/3875-construct-uniform-parity-array-i) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0349-intersection-of-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
@@ -65,12 +67,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/0349-intersection-of-two-arrays) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Shreyansh140602/LeetcodebySh/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Union-Find
 |  |
